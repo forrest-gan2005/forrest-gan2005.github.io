@@ -47,7 +47,7 @@ numbered automatically. Copy a block, delete its `<figure>` (unless you draw a n
 </li>
 ```
 
-- **Status**: `<span class="status">In preparation</span>`, `<span class="status">Manuscript</span>`, or
+- **Status**: `<span class="status">In preparation</span>`, `<span class="status">Preprint</span>`, or
   `<span class="status is-review">Under review</span>` (shown in the accent colour).
 - **One summary paragraph** per paper keeps the desktop layout tidy.
 - **Figure** (optional): add a `<figure class="fig">` with an inline `<svg>` and a `<figcaption>` after
@@ -55,10 +55,12 @@ numbered automatically. Copy a block, delete its `<figure>` (unless you draw a n
   deleting papers never misnumbers them. Draw with the `f-*` classes in `style.css` so the figure
   follows the light/dark theme, give the `<svg>` `role="img"` and an `aria-label`, and keep labels as
   live `<text>`.
-- Each paper shows a short descriptive title and a one-paragraph summary written for this page.
-  At publication, add the venue and arXiv link.
+- A paper that is public shows its real title and link; the others show a short descriptive title. Each
+  has a one-paragraph summary written for this page.
 
-## At publication
+## On arXiv and at publication
+
+On arXiv only: use the real title, the status `Preprint` and the arXiv link (step 2). At publication:
 
 1. Replace the status with the venue name and keep the year after the dot:
    `<span class="status">Venue</span> · 2026` (without `is-review`, which only colours "Under review").

@@ -141,12 +141,13 @@
       </ul>
     </section>
 
-    <!-- Research: one <li class="entry"> per paper, numbered automatically. Each paper shows a short descriptive
-         title and a one-paragraph summary written for this page; figures are either schematics drawn for this page with the f-* classes
+    <!-- Research: one <li class="entry"> per paper, numbered automatically. A paper that is public (arXiv
+         or published) shows its real title and link; the others show a short descriptive title. Each has a
+         one-paragraph summary written for this page; figures are either schematics drawn for this page with the f-* classes
          or, like the faces figure, generated from a paper's data by a script kept with that paper.
-         At publication, add the venue and the arXiv link.
+         Once a paper is on arXiv, switch it to its real title and add the link; at publication, add the venue.
          To add a paper, copy an <li> block, delete its <figure> unless you draw a new one, and edit it. Keep one summary paragraph.
-           status  <span class="status">In preparation</span>, <span class="status">Manuscript</span>, or
+           status  <span class="status">In preparation</span>, <span class="status">Preprint</span> (with an arXiv link), or
                    <span class="status is-review">Under review</span>; at publication, the venue name takes its place
                    and the year after the dot stays: <span class="status">Venue</span> · 2026
            links   at publication, at the end of the meta line, with the arrow from the Code links:
@@ -209,9 +210,9 @@
         </li>
 
         <li class="entry">
-          <h3>Do LLM assistants act on what they remember about users?</h3>
-          <p class="meta"><span class="status">Manuscript</span> · 2026</p>
-          <p>Models that remember details about their users can repeat them back when asked, yet seldom act on them when a new request quietly calls for it. I&nbsp;suggest simple checks for whether a model is truly drawing on what it remembers, rather than giving advice that would suit anyone or simply reacting to a longer prompt.</p>
+          <h3>Recall Is Not Enough: Two <span class="nowrap">Small-Scale</span> Diagnostics of Unprompted <span class="nowrap">Personal-Memory</span> Use in LLMs</h3>
+          <p class="meta"><span class="status">Preprint</span> · 2026 · <a href="https://arxiv.org/abs/2612.33143">arXiv<span class="ext" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M1.75 10.25l8.5-8.5M4.75 1.75h5.5v5.5"/></svg></span></a></p>
+          <p>An assistant that knows about a user’s <span class="nowrap">tree-nut</span> allergy should think of it when asked for a macaron recipe. In two small studies, models recalled such facts when asked directly but often failed to apply them unprompted: facts stored in per-user LoRA adapters were recalled 94% of the time but applied in a personalized way only 6% of the time, against 73% with the fact in context. I&nbsp;propose two inexpensive controls that separate memory use from generic advice and from the mere effect of added context.</p>
           <figure class="fig">
             <svg viewBox="0 14 272 140" width="272" height="140" role="img" aria-label="Diagram: a fact stored in the assistant’s memory reaches a direct question about it, but a dashed line toward a later request that depends on it stops short.">
               <text class="f-word f-mute" data-fade="0 300" x="8" y="36">Memory</text>
@@ -230,7 +231,7 @@
               <text class="f-word" data-fade="1350 300" x="213" y="134" text-anchor="middle">needs it, unasked</text>
               <text class="f-word f-mute" data-fade="1700 300" x="114" y="146" text-anchor="middle">unused</text>
             </svg>
-            <figcaption><b>Remembered, not used.</b> Asked about a stored fact, the assistant can recall it; a later request that quietly relies on the fact is often answered as if it had never been stored.</figcaption>
+            <figcaption><b>Remembered, not used.</b> Asked directly, the model recalls the stored fact; when a later request needs the fact but does not mention it, the fact often goes unused.</figcaption>
           </figure>
         </li>
       </ol>
@@ -269,7 +270,7 @@
   </main>
 
   <footer class="colophon wrap">
-    <p>Last updated November 2026</p>
+    <p>Last updated December 2026</p>
   </footer>
 
   <!-- Colour theme switch: Auto (follow the system), Light or Dark. A saved choice is already applied by the

@@ -40,7 +40,8 @@ def link(label, url):
 
 def rich(text):
     """Escape text, then apply **bold** and [label](url)."""
-    out = re.sub(r"\bI ", "I&nbsp;", escape(text, quote=False))   # never leave "I" at the end of a line
+    # Never leave "I" at the end of a line. A span, not &nbsp;: Charter's no-break space is wider than its space.
+    out = re.sub(r"\bI \w+", r'<span class="nowrap">\g<0></span>', escape(text, quote=False))
     out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: f'<a href="{href(m.group(2))}">{m.group(1)}</a>', out)
 

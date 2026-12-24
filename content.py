@@ -33,9 +33,9 @@ TOPICS = [
 
 BIO = [
     "I’m a third-year computer science undergraduate at UNSW Sydney, conducting independent research on language models.",
-    "I’m interested in **long-term memory** and **continual learning**. My long-term goal is to understand how "
-    "language models can learn continuously from experience, integrate new knowledge, and retain what matters. I also "
-    "use **mechanistic interpretability** to study how these capabilities emerge and where they break down.",
+    "My research interests lie in **long-term memory** and **continual learning**. I aim to build language models that "
+    "learn from experience, adapt to new information, and retain what matters. I also use **mechanistic "
+    "interpretability** to understand how these capabilities emerge and where they break down.",
     "I’m open to research collaborations and internship opportunities.",
 ]
 

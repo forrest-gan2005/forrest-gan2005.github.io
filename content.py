@@ -7,20 +7,20 @@ This file is in a public repository: keep anything that should stay private out 
 UPDATED = "2026-12"          # shown in the footer
 
 PERSON = {
-    "name": "Huangsheng Gan",
+    "name": "HuangSheng Gan",
     "affiliation": "UNSW Sydney",
     "url": "https://huangshenggan.com/",
     "email": "ForrestGan1103@outlook.com",
     "github": "https://github.com/forrest-gan2005",
     "scholar": None,         # "https://scholar.google.com/citations?user=..."
     "cv": None,              # "cv.pdf", once the file is in this folder
-    "photo": None,           # {"src": "photo.jpg", "alt": "Huangsheng Gan"}: about 400 x 480 px, shown at 160 px
+    "photo": None,           # {"src": "photo.jpg", "alt": "HuangSheng Gan"}: about 400 x 480 px, shown at 160 px
 }
 
 # Search results, link previews and structured data.
-PAGE_TITLE = "Huangsheng Gan · UNSW Sydney · Language model research"
+PAGE_TITLE = "HuangSheng Gan · UNSW Sydney · Language model research"
 DESCRIPTION = (
-    "Huangsheng Gan is an undergraduate at UNSW Sydney doing independent research on language models: "
+    "HuangSheng Gan is an undergraduate at UNSW Sydney doing independent research on language models: "
     "long-term memory, continual learning and interpretability."
 )
 TOPICS = [
@@ -52,7 +52,7 @@ NEWS = [
 PUBLICATIONS = [
     {
         "title": "Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs",
-        "authors": ["Huangsheng Gan"],
+        "authors": ["HuangSheng Gan"],
         "venue": "arXiv preprint",
         "date": "2026-12-20",
         "peer_reviewed": False,

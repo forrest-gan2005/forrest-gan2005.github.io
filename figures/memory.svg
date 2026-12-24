@@ -1,0 +1,12 @@
+<svg viewBox="0 0 200 100" width="200" height="100">
+  <path class="line" d="M1 14.5H57V73.5H1Z"/>
+  <path class="line" d="M9 29.5H48M9 58.5H42"/>
+  <path class="mark" d="M9 44H45"/>
+  <circle class="dot" cx="50" cy="44" r="2.6"/>
+  <path class="mark" d="M55 43C86 41 88 15 113 14"/>
+  <path class="head" d="M121 14L112.500 10.200V17.800Z"/>
+  <path class="line dashed" d="M55 45C82 47 84 72 103 74"/>
+  <text class="quiet" x="29" y="92" text-anchor="middle">memory</text>
+  <text x="127" y="18.500">asked for</text>
+  <text class="quiet" x="127" y="78.500">only implied</text>
+</svg>

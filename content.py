@@ -12,7 +12,7 @@ PERSON = {
     "url": "https://huangshenggan.com/",
     "email": "ForrestGan1103@outlook.com",
     "github": "https://github.com/forrest-gan2005",
-    "scholar": None,         # "https://scholar.google.com/citations?user=..."
+    "scholar": "https://scholar.google.com/citations?user=oK1rQ-sAAAAJ",
     "cv": None,              # "cv.pdf", once the file is in this folder
     "photo": None,           # {"src": "photo.jpg", "alt": "HuangSheng Gan"}: about 400 x 480 px, shown at 160 px
 }

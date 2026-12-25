@@ -39,7 +39,7 @@ It also writes the structured data (Person, ScholarlyArticle) and a new `style.c
 
 Add an entry to `POSTS` in `content.py` (slug, title, subtitle, full date, source) and write the text in
 `posts/<slug>.md`. `build.py` writes `blog/<slug>/index.html`, lists the post on `blog/index.html` and adds Blog to the homepage's contact
-line. `SITE_PAGES` in `build.py` is where a Publications or Projects page would be linked the same way; secondary pages
+line, and the three newest posts appear in a Blog section after Ongoing Research. `SITE_PAGES` in `build.py` is where a Publications or Projects page would be linked the same way; secondary pages
 use `template-page.html`.
 The Markdown is a small subset: `## headings`, paragraphs, `- lists`, tables, fenced code, `**bold**`, `*italic*`,
 `` `code` `` and `[links](https://...)`. A line `![alt text](posts/figures/x.svg "caption")` inlines an SVG figure, so it

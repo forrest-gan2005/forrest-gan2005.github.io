@@ -131,6 +131,15 @@ def entries(items):
         f'          <p>{rich(i["summary"])}</p></li>' for i in items) + "\n      </ul>"
 
 
+def blog_teaser(limit=3):
+    """The newest posts on the homepage, with a link to the full list."""
+    posts = sorted(c.POSTS, key=lambda p: p["date"], reverse=True)[:limit]
+    rows = "\n".join(f'        <li><h3><a href="blog/{escape(p["slug"])}/">{title(p["title"])}</a></h3>\n'
+                     f'          <p>{escape(p["subtitle"])}</p></li>' for p in posts)
+    return section("blog", "Blog", f'      <ul class="entries">\n{rows}\n      </ul>\n'
+                                   f'      <p class="more"><a href="blog/">All posts →</a></p>')
+
+
 def education():
     return "\n".join(f'      <h3 class="row">{escape(e["place"])} <span class="when">{escape(e["years"])}</span></h3>\n'
                      f'      <p>{escape(e["detail"])}</p>' for e in c.EDUCATION)
@@ -300,6 +309,8 @@ def build():
     parts = [intro()] + ([news()] if c.NEWS else []) + publications()
     if c.ONGOING:
         parts.append(section("ongoing", "Ongoing Research", entries(c.ONGOING)))
+    if getattr(c, "POSTS", None):
+        parts.append(blog_teaser())
     if c.PROJECTS:
         parts.append(section("projects", "Selected Projects", entries(c.PROJECTS)))
     if c.EDUCATION:

@@ -1,0 +1,92 @@
+<svg viewBox="0 0 560 376" width="560" height="376" xmlns="http://www.w3.org/2000/svg">
+<text x="72.0" y="30.0" class="sm q">Layout A</text>
+<rect class="hl-cool" x="64" y="37.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="52.0" class="sm q" text-anchor="end">1</text>
+<text x="74.0" y="52.0" class="mono">b = 1</text>
+<rect class="hl-cool" x="64" y="57.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="72.0" class="sm q" text-anchor="end">2</text>
+<text x="74.0" y="72.0" class="mono">z = b</text>
+<text x="56.0" y="92.0" class="sm q" text-anchor="end">3</text>
+<text x="74.0" y="92.0" class="mono q">c = 3</text>
+<text x="56.0" y="112.0" class="sm q" text-anchor="end">4</text>
+<text x="74.0" y="112.0" class="mono q">h = 8</text>
+<text x="56.0" y="132.0" class="sm q" text-anchor="end">5</text>
+<text x="74.0" y="132.0" class="mono q">s = c</text>
+<rect class="hl" x="64" y="137.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="152.0" class="sm q" text-anchor="end">6</text>
+<text x="74.0" y="152.0" class="mono">i = s</text>
+<text x="56.0" y="172.0" class="sm q" text-anchor="end">7</text>
+<text x="74.0" y="172.0" class="mono q">k = 6</text>
+<rect class="hl-cool" x="64" y="177.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="192.0" class="sm q" text-anchor="end">8</text>
+<text x="74.0" y="192.0" class="mono">l = z</text>
+<rect class="hl" x="64" y="197.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="212.0" class="sm q" text-anchor="end">9</text>
+<text x="74.0" y="212.0" class="mono">u = k</text>
+<rect class="hl" x="64" y="217.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="232.0" class="sm q" text-anchor="end">10</text>
+<text x="74.0" y="232.0" class="mono">r = h</text>
+<rect class="hl-cool" x="64" y="237.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="252.0" class="sm q" text-anchor="end">11</text>
+<text x="74.0" y="252.0" class="mono">m = 2</text>
+<rect class="hl-cool" x="64" y="257.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="272.0" class="sm q" text-anchor="end">12</text>
+<text x="74.0" y="272.0" class="mono">t = m</text>
+<rect class="hl" x="64" y="277.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="292.0" class="sm q" text-anchor="end">13</text>
+<text x="74.0" y="292.0" class="mono">n = r</text>
+<text x="56.0" y="312.0" class="sm q" text-anchor="end">14</text>
+<text x="74.0" y="312.0" class="mono q">q = u</text>
+<rect class="hl-cool" x="64" y="317.5" width="112" height="18" rx="4"/>
+<text x="56.0" y="332.0" class="sm q" text-anchor="end">15</text>
+<text x="74.0" y="332.0" class="mono">f = t</text>
+<text x="392.0" y="30.0" class="sm q">Layout B</text>
+<rect class="hl-cool" x="384" y="37.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="52.0" class="sm q" text-anchor="end">1</text>
+<text x="394.0" y="52.0" class="mono">b = 1</text>
+<rect class="hl-cool" x="384" y="57.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="72.0" class="sm q" text-anchor="end">2</text>
+<text x="394.0" y="72.0" class="mono">z = b</text>
+<text x="376.0" y="92.0" class="sm q" text-anchor="end">3</text>
+<text x="394.0" y="92.0" class="mono q">c = 3</text>
+<text x="376.0" y="112.0" class="sm q" text-anchor="end">4</text>
+<text x="394.0" y="112.0" class="mono q">h = 8</text>
+<text x="376.0" y="132.0" class="sm q" text-anchor="end">5</text>
+<text x="394.0" y="132.0" class="mono q">s = c</text>
+<rect class="hl" x="384" y="137.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="152.0" class="sm q" text-anchor="end">6</text>
+<text x="394.0" y="152.0" class="mono">r = h</text>
+<text x="376.0" y="172.0" class="sm q" text-anchor="end">7</text>
+<text x="394.0" y="172.0" class="mono q">k = 6</text>
+<rect class="hl-cool" x="384" y="177.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="192.0" class="sm q" text-anchor="end">8</text>
+<text x="394.0" y="192.0" class="mono">l = z</text>
+<rect class="hl" x="384" y="197.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="212.0" class="sm q" text-anchor="end">9</text>
+<text x="394.0" y="212.0" class="mono">n = r</text>
+<rect class="hl" x="384" y="217.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="232.0" class="sm q" text-anchor="end">10</text>
+<text x="394.0" y="232.0" class="mono">i = s</text>
+<rect class="hl-cool" x="384" y="237.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="252.0" class="sm q" text-anchor="end">11</text>
+<text x="394.0" y="252.0" class="mono">m = 2</text>
+<rect class="hl-cool" x="384" y="257.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="272.0" class="sm q" text-anchor="end">12</text>
+<text x="394.0" y="272.0" class="mono">t = m</text>
+<rect class="hl" x="384" y="277.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="292.0" class="sm q" text-anchor="end">13</text>
+<text x="394.0" y="292.0" class="mono">u = k</text>
+<text x="376.0" y="312.0" class="sm q" text-anchor="end">14</text>
+<text x="394.0" y="312.0" class="mono q">q = u</text>
+<rect class="hl-cool" x="384" y="317.5" width="112" height="18" rx="4"/>
+<text x="376.0" y="332.0" class="sm q" text-anchor="end">15</text>
+<text x="394.0" y="332.0" class="mono">f = t</text>
+<path class="warm-curve" d="M182 147C270.0 147 270.0 227 358 227"/>
+<path class="warm-curve" d="M182 207C270.0 207 270.0 287 358 287"/>
+<path class="warm-curve" d="M182 227C270.0 227 270.0 147 358 147"/>
+<path class="warm-curve" d="M182 287C270.0 287 270.0 207 358 207"/>
+<rect class="hl-cool" x="0" y="356" width="22" height="14" rx="3"/>
+<text x="30.0" y="368.0" class="sm q">queried paths, same lines in both layouts</text>
+<rect class="hl" x="318" y="356" width="22" height="14" rx="3"/>
+<text x="348.0" y="368.0" class="sm q">background lines that move</text>
+</svg>

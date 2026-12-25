@@ -84,6 +84,18 @@ ONGOING = [
     },
 ]
 
+# Blog posts. The section is left out while this list is empty; newest first is automatic.
+#   The text lives in `source` (Markdown, see README); the page is written to blog/<slug>/index.html.
+POSTS = [
+    {
+        "slug": "never-built",
+        "title": "The Programming Language I Never Built",
+        "subtitle": "What I learned from trying to design a programming language for language models.",
+        "date": "2026-12-25",
+        "source": "posts/never-built.md",
+    },
+]
+
 PROJECTS = [
     {
         "title": "Transformer language model from scratch",

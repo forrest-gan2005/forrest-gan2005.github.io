@@ -1,0 +1,34 @@
+<svg viewBox="0 0 560 306" width="560" height="306" xmlns="http://www.w3.org/2000/svg">
+<rect class="card" x="0.5" y="8.5" width="254" height="150" rx="8"/>
+<text x="18.0" y="34.0" class="sm q">Asked: what is x?</text>
+<text x="22.0" y="62.0" class="mono">b = 7</text>
+<text x="22.0" y="84.0" class="mono">y = b</text>
+<rect class="hl" x="10" y="90" width="235" height="22" rx="4"/>
+<text x="22.0" y="106.0" class="mono">a = 3</text>
+<text x="22.0" y="128.0" class="mono">x = a</text>
+<text x="237.0" y="106.0" class="sm" text-anchor="end">copy → 3</text>
+<rect class="card" x="305.5" y="8.5" width="254" height="150" rx="8"/>
+<text x="323.0" y="34.0" class="sm q">Asked: what is y?</text>
+<text x="327.0" y="62.0" class="mono">a = 3</text>
+<text x="327.0" y="84.0" class="mono">x = a</text>
+<rect class="hl" x="315" y="90" width="235" height="22" rx="4"/>
+<text x="327.0" y="106.0" class="mono">b = 7</text>
+<text x="327.0" y="128.0" class="mono">y = b</text>
+<text x="542.0" y="106.0" class="sm" text-anchor="end">copy → 7</text>
+<text x="280.0" y="69.0" class="sm q it" text-anchor="middle">swap</text>
+<path class="link" d="M266.0 81.0H290.0M294.0 91.0H270.0"/>
+<path class="link-head" d="M296.0 81.0l-7 -4v8zM264.0 91.0l7 -4v8z"/>
+<text x="0.0" y="190.0" class="sm q">Cross the two orders with the two questions, and copying the last number gets 2 of 4.</text>
+<text x="290.0" y="212.0" class="sm q" text-anchor="middle">ask x  (answer 3)</text>
+<text x="418.0" y="212.0" class="sm q" text-anchor="middle">ask y  (answer 7)</text>
+<text x="214.0" y="246.0" class="label" text-anchor="end">order chosen for x</text>
+<rect class="cell-good" x="230" y="224" width="120" height="34" rx="5"/>
+<text x="290.0" y="246.0" class="mono" text-anchor="middle">3 ✓</text>
+<rect class="cell" x="358" y="224" width="120" height="34" rx="5"/>
+<text x="418.0" y="246.0" class="mono q" text-anchor="middle">3 ✗</text>
+<text x="214.0" y="286.0" class="label" text-anchor="end">order chosen for y</text>
+<rect class="cell" x="230" y="264" width="120" height="34" rx="5"/>
+<text x="290.0" y="286.0" class="mono q" text-anchor="middle">7 ✗</text>
+<rect class="cell-good" x="358" y="264" width="120" height="34" rx="5"/>
+<text x="418.0" y="286.0" class="mono" text-anchor="middle">7 ✓</text>
+</svg>

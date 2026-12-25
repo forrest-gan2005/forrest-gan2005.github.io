@@ -16,7 +16,9 @@ Commit `index.html` together with the files it was built from: GitHub Pages serv
 | `template.html` | `<head>`, footer and the light/dark switch |
 | `style.css` | Layout, type and colours (the dark colours appear twice; change both) |
 | `figures/` | Optional small research figures |
-| `index.html` | Generated. Do not edit by hand |
+| `posts/` | Blog posts in Markdown, and `posts/figures/make.py`, which draws their figures |
+| `template-post.html`, `template-page.html` | The page around a blog post; a secondary page such as the blog list |
+| `index.html`, `blog/` | Generated. Do not edit by hand |
 
 ## Common edits, all in `content.py`
 
@@ -32,6 +34,17 @@ Commit `index.html` together with the files it was built from: GitHub Pages serv
 
 The build stops with a message if a linked file is missing, a date is malformed or an address is not `https://`.
 It also writes the structured data (Person, ScholarlyArticle) and a new `style.css?v=` whenever the styles change.
+
+## Blog posts
+
+Add an entry to `POSTS` in `content.py` (slug, title, subtitle, full date, source) and write the text in
+`posts/<slug>.md`. `build.py` writes `blog/<slug>/index.html`, lists the post on `blog/index.html` and adds Blog to the homepage's contact
+line. `SITE_PAGES` in `build.py` is where a Publications or Projects page would be linked the same way; secondary pages
+use `template-page.html`.
+The Markdown is a small subset: `## headings`, paragraphs, `- lists`, tables, fenced code, `**bold**`, `*italic*`,
+`` `code` `` and `[links](https://...)`. A line `![alt text](posts/figures/x.svg "caption")` inlines an SVG figure, so it
+follows the colour theme like the homepage figure. The blog figures use their own classes (`warm-fill`, `cool-fill`,
+`grid`, `halo` and others at the end of `style.css`); after changing `posts/figures/make.py`, run it, then `build.py`.
 
 ## Figures
 

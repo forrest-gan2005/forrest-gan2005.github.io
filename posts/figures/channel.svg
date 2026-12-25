@@ -1,0 +1,42 @@
+<svg viewBox="0 0 560 280" width="560" height="280" xmlns="http://www.w3.org/2000/svg">
+<circle class="warm-fill" cx="5.0" cy="13.5" r="5"/>
+<text x="16.0" y="18.0" class="sm q">copy the first number</text>
+<circle class="cool-fill" cx="194.2" cy="13.5" r="5"/>
+<text x="205.2" y="18.0" class="sm q">copy the last number</text>
+<path class="grid" d="M168.0 50V254"/>
+<text x="168.0" y="272.0" class="sm q" text-anchor="middle">0%</text>
+<path class="grid" d="M251.0 50V254"/>
+<text x="251.0" y="272.0" class="sm q" text-anchor="middle">25%</text>
+<path class="grid" d="M334.0 50V254"/>
+<text x="334.0" y="272.0" class="sm q" text-anchor="middle">50%</text>
+<path class="grid" d="M417.0 50V254"/>
+<text x="417.0" y="272.0" class="sm q" text-anchor="middle">75%</text>
+<path class="grid" d="M500.0 50V254"/>
+<text x="500.0" y="272.0" class="sm q" text-anchor="middle">100%</text>
+<path class="ref" d="M274.0 50V254"><title>Order independent of the question: 31.9%</title></path>
+<text x="279.0" y="47.0" class="sm q it halo">no leak ≈ 32%</text>
+<text x="152.0" y="67.0" class="sm q" text-anchor="end">orders for</text>
+<text x="152.0" y="85.0" class="label" text-anchor="end">Qwen2.5-0.5B</text>
+<path class="warm-fill" d="M168 58H390.8Q394.8 58 394.8 62.0V67.0Q394.8 71 390.8 71H168Z"><title>Orders for Qwen2.5-0.5B, copy the first number: 68.3%</title></path>
+<text x="400.8" y="69.0" class="sm halo">68.3%</text>
+<path class="cool-fill" d="M168 73H266.3Q270.3 73 270.3 77.0V82.0Q270.3 86 266.3 86H168Z"><title>Orders for Qwen2.5-0.5B, copy the last number: 30.8%</title></path>
+<text x="276.3" y="84.0" class="sm halo">30.8%</text>
+<text x="152.0" y="119.0" class="sm q" text-anchor="end">orders for</text>
+<text x="152.0" y="137.0" class="label" text-anchor="end">Llama-3.2-1B</text>
+<path class="warm-fill" d="M168 110H470.7Q474.7 110 474.7 114.0V119.0Q474.7 123 470.7 123H168Z"><title>Orders for Llama-3.2-1B, copy the first number: 92.4%</title></path>
+<text x="480.7" y="121.0" class="sm halo">92.4%</text>
+<path class="cool-fill" d="M168 125H169.2Q170.5 125 170.5 126.2V136.8Q170.5 138 169.2 138H168Z"><title>Orders for Llama-3.2-1B, copy the last number: 0.8%</title></path>
+<text x="176.5" y="136.0" class="sm halo">0.8%</text>
+<text x="152.0" y="171.0" class="sm q" text-anchor="end">orders for</text>
+<text x="152.0" y="189.0" class="label" text-anchor="end">Qwen2.5-Coder-1.5B</text>
+<path class="warm-fill" d="M168 162H219.8Q223.8 162 223.8 166.0V171.0Q223.8 175 219.8 175H168Z"><title>Orders for Qwen2.5-Coder-1.5B, copy the first number: 16.8%</title></path>
+<text x="229.8" y="173.0" class="sm halo">16.8%</text>
+<path class="cool-fill" d="M168 177H370.1Q374.1 177 374.1 181.0V186.0Q374.1 190 370.1 190H168Z"><title>Orders for Qwen2.5-Coder-1.5B, copy the last number: 62.1%</title></path>
+<text x="380.1" y="188.0" class="sm halo">62.1%</text>
+<text x="152.0" y="223.0" class="sm q" text-anchor="end">orders for</text>
+<text x="152.0" y="241.0" class="label" text-anchor="end">Qwen2.5-Coder-7B</text>
+<path class="warm-fill" d="M168 214H177.2Q181.2 214 181.2 218.0V223.0Q181.2 227 177.2 227H168Z"><title>Orders for Qwen2.5-Coder-7B, copy the first number: 4.0%</title></path>
+<text x="187.2" y="225.0" class="sm halo">4.0%</text>
+<path class="cool-fill" d="M168 229H401.0Q405.0 229 405.0 233.0V238.0Q405.0 242 401.0 242H168Z"><title>Orders for Qwen2.5-Coder-7B, copy the last number: 71.4%</title></path>
+<text x="411.0" y="240.0" class="sm halo">71.4%</text>
+</svg>

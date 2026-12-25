@@ -1,0 +1,47 @@
+<svg viewBox="0 0 560 248" width="560" height="248" xmlns="http://www.w3.org/2000/svg">
+<circle class="neutral-fill" cx="5.0" cy="13.5" r="5"/>
+<text x="16.0" y="18.0" class="sm q">random</text>
+<rect class="cool-fill" x="81.2" y="9" width="3" height="14" rx="1"/>
+<text x="92.2" y="18.0" class="sm q">simple baseline</text>
+<circle class="warm-fill" cx="227.2" cy="13.5" r="5"/>
+<text x="238.2" y="18.0" class="sm q">scheduler</text>
+<text x="560.0" y="18.0" class="sm q" text-anchor="end">scheduler − baseline</text>
+<path class="grid" d="M168.0 44V222"/>
+<text x="168.0" y="240.0" class="sm q" text-anchor="middle">0%</text>
+<path class="grid" d="M227.0 44V222"/>
+<text x="227.0" y="240.0" class="sm q" text-anchor="middle">25%</text>
+<path class="grid" d="M286.0 44V222"/>
+<text x="286.0" y="240.0" class="sm q" text-anchor="middle">50%</text>
+<path class="grid" d="M345.0 44V222"/>
+<text x="345.0" y="240.0" class="sm q" text-anchor="middle">75%</text>
+<path class="grid" d="M404.0 44V222"/>
+<text x="404.0" y="240.0" class="sm q" text-anchor="middle">100%</text>
+<text x="152.0" y="67.0" class="label" text-anchor="end">Qwen2.5-0.5B</text>
+<path class="link" d="M220.8 62H272.6"/>
+<circle class="neutral-fill" cx="220.8" cy="62" r="6"><title>Qwen2.5-0.5B, random order: 22.4%</title></circle>
+<rect class="cool-fill" x="270.9" y="47" width="3.5" height="30" rx="1.5"><title>Qwen2.5-0.5B, simple baseline: 44.3%</title></rect>
+<circle class="warm-fill ring" cx="270.8" cy="62" r="6"><title>Qwen2.5-0.5B, scheduler: 43.6%</title></circle>
+<text x="468.0" y="67.0" class="num" text-anchor="end">−0.78</text>
+<text x="560.0" y="67.0" class="sm q" text-anchor="end">[−2.08, +0.49]</text>
+<text x="152.0" y="113.0" class="label" text-anchor="end">Llama-3.2-1B</text>
+<path class="link" d="M200.3 108H234.6"/>
+<circle class="neutral-fill" cx="200.3" cy="108" r="6"><title>Llama-3.2-1B, random order: 13.7%</title></circle>
+<rect class="cool-fill" x="232.9" y="93" width="3.5" height="30" rx="1.5"><title>Llama-3.2-1B, simple baseline: 28.2%</title></rect>
+<circle class="warm-fill ring" cx="233.3" cy="108" r="6"><title>Llama-3.2-1B, scheduler: 27.7%</title></circle>
+<text x="468.0" y="113.0" class="num" text-anchor="end">−0.55</text>
+<text x="560.0" y="113.0" class="sm q" text-anchor="end">[−1.39, +0.26]</text>
+<text x="152.0" y="159.0" class="label" text-anchor="end">Qwen2.5-Coder-1.5B</text>
+<path class="link" d="M273.2 154H309.3"/>
+<circle class="neutral-fill" cx="273.2" cy="154" r="6"><title>Qwen2.5-Coder-1.5B, random order: 44.6%</title></circle>
+<rect class="cool-fill" x="307.5" y="139" width="3.5" height="30" rx="1.5"><title>Qwen2.5-Coder-1.5B, simple baseline: 59.9%</title></rect>
+<circle class="warm-fill ring" cx="312.9" cy="154" r="6"><title>Qwen2.5-Coder-1.5B, scheduler: 61.4%</title></circle>
+<text x="468.0" y="159.0" class="num" text-anchor="end">+1.53</text>
+<text x="560.0" y="159.0" class="sm q" text-anchor="end">[+0.17, +2.84]</text>
+<text x="152.0" y="205.0" class="label" text-anchor="end">Qwen2.5-Coder-7B</text>
+<path class="link" d="M293.6 200H361.4"/>
+<circle class="neutral-fill" cx="293.6" cy="200" r="6"><title>Qwen2.5-Coder-7B, random order: 53.2%</title></circle>
+<rect class="cool-fill" x="359.7" y="185" width="3.5" height="30" rx="1.5"><title>Qwen2.5-Coder-7B, simple baseline: 82.0%</title></rect>
+<circle class="warm-fill ring" cx="362.0" cy="200" r="6"><title>Qwen2.5-Coder-7B, scheduler: 82.2%</title></circle>
+<text x="468.0" y="205.0" class="num" text-anchor="end">+0.23</text>
+<text x="560.0" y="205.0" class="sm q" text-anchor="end">[−0.69, +1.13]</text>
+</svg>
